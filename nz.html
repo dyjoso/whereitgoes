@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en-NZ"><head><meta charset="utf-8">
+<title>New Zealand government snapshot</title>
+<meta name="description" content="A plain-language look at New Zealand's central government: where tax money goes, how daily life has moved since 2017, who started and finished big projects, and main decisions from 2023 to 2026.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17101f);--ink:light-dark(#221530,#f4eefa);--mute:light-dark(#645a70,#b5a9c3);--line:light-dark(#ddd6e4,#3b2f49);--soft:light-dark(#f5f1f8,#221830);--a:light-dark(#b9561c,#ea8f52);--b:light-dark(#6b48c0,#ab91f2);--c:light-dark(#007f6d,#35b5a2);--at:light-dark(#fbeadd,#3a2320);--bt:light-dark(#ece6fa,#2c2148);--ct:light-dark(#dcf1ed,#15332f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+section,footer{padding:clamp(32px,5vw,64px) max(16px,calc((100vw - 1120px)/2),4vw)}
+h1{font-size:clamp(33px,5.2vw,52px);line-height:1.05;font-weight:800;margin:0 0 14px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(27px,3.6vw,38px);line-height:1.1;font-weight:800;margin:0 0 10px;letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:19px;line-height:1.25;margin:0;font-weight:800}
+p{margin:0 0 14px;max-width:66ch}
+.s{font-size:14px;color:var(--mute);line-height:1.45}
+button,summary{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+#top{background:#2a1836;color:#fff}
+#top :focus-visible{outline-color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px 44px;align-items:center}
+#map{position:relative;height:440px}
+#map button{position:absolute;border:0;background:#f3a76b;color:#2a1836;text-align:left;padding:7px 9px;overflow:hidden;line-height:1.12;font-size:14px;font-weight:600;display:flex;flex-direction:column;justify-content:flex-start;gap:3px;border-radius:3px}
+#map button b{font-size:21px;font-weight:800}
+#map .r0,#map .r1{font-size:18px}#map .r0 b,#map .r1 b{font-size:44px;letter-spacing:-.02em}
+#map .r3{display:block;padding:5px 9px}#map .r3 b{font-size:18px}
+#map button[aria-pressed=true]{background:#fff}
+#tell{min-height:112px;border-top:1px solid #6d5a7c;padding-top:12px;margin:4px 0 0}
+#tell b{display:block;font-size:19px}
+#top .s{color:#cfc1db}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:16px}
+nav a{color:#fff;font-weight:600;padding:10px 0;text-underline-offset:4px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;margin:22px 0 30px}
+.three b{display:block;font-size:clamp(32px,4.6vw,48px);font-weight:800;line-height:1.05;letter-spacing:-.02em}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 3.2em;gap:4px 14px;align-items:center;margin:9px 0}
+.row i{display:block;height:20px;background:var(--a);border-radius:0 4px 4px 0}
+.row b{text-align:right;font-variant-numeric:tabular-nums}
+#life{background:var(--soft)}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 18px;font-size:15px}
+.tag{display:inline-block;border-radius:4px;padding:2px 8px;font-size:14px;font-weight:600;line-height:1.35}
+.A{background:var(--at);color:var(--a)}.B{background:var(--bt);color:var(--b)}.C{background:var(--ct);color:var(--c)}.N{background:var(--soft);color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.chips button{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:22px;background:var(--bg);font-weight:600;font-size:16px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:18px}
+.card{background:var(--bg);border-radius:8px;padding:18px}
+.card>p{margin:4px 0 12px;font-size:15px;color:var(--mute)}
+.snap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 10px}
+.snap b{display:block;font-size:clamp(21px,5.6vw,27px);font-weight:800;line-height:1.1;letter-spacing:-.02em}
+.snap span{font-size:14px;color:var(--mute)}
+.move{font-size:15px;margin:0 0 6px}
+svg{display:block;width:100%;height:172px;touch-action:pan-y}
+svg text{font:13px Figtree,system-ui,sans-serif;fill:var(--mute)}
+details>summary{min-height:44px;display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+details>summary::after{content:"+";margin-left:auto;font-size:24px;font-weight:500;line-height:1}
+details[open]>summary::after{content:"\2212"}
+.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:2px 14px;font-size:14px;margin:0 0 10px;font-variant-numeric:tabular-nums}
+.nums span{display:flex;justify-content:space-between;border-bottom:1px solid var(--line)}
+.proj{border-top:1px solid var(--line)}
+.proj:last-child{border-bottom:1px solid var(--line)}
+.proj>summary{padding:16px 0;align-items:flex-start;font-weight:400}
+.proj>summary>div{flex:1}
+.st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:12px}
+.st div{border-radius:4px;padding:7px 9px;line-height:1.25;font-size:14px}
+.st b{display:block;font-size:14px;font-weight:500;color:var(--ink)}
+.st strong{display:block;font-size:16px}
+.now{font-size:15px;color:var(--mute);margin:3px 0 0}
+.steps{margin:0 0 12px;padding:0;list-style:none;max-width:74ch}
+.steps li{padding:0 0 9px}
+.did{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px 40px;margin-top:22px}
+.did ul{margin:8px 0 0;padding:0;list-style:none}.did li{padding:8px 0;border-top:1px solid var(--line);font-size:16px}
+.did li span{color:var(--mute);font-size:14px;display:block}
+#did{background:var(--soft)}
+footer{background:#2a1836;color:#fff}footer p{font-size:15px;max-width:74ch}footer h2{font-size:24px}
+@media(max-width:780px){.hero{grid-template-columns:minmax(0,1fr)}#map{height:560px}.three{grid-template-columns:minmax(0,1fr);gap:16px}.st{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr) auto}.row i{grid-column:1/-1;grid-row:2}}
+</style></head><body>
+<section id="top"><div class="hero"><div>
+<h1>Where each $100 of government spending goes</h1>
+<p>New Zealand's central government spent $146.3 billion in the year to June 2026. More than two thirds went on welfare and super, health, and education.</p>
+<div id="tell" aria-live="polite"></div>
+<nav aria-label="On this page"><a href="#money">Money</a><a href="#life">Daily life</a><a href="#projects">Who started what</a><a href="#did">Decisions</a></nav>
+</div><div id="map" role="group" aria-label="Spending out of each $100. Choose a block for detail"></div></div>
+<p class="s" style="margin:18px 0 0">Independent page, not made by or for the government. Tap a block for detail. Source: Treasury, core Crown expenses, year to June 2026. Day-to-day spending, so new roads and buildings are mostly not in it. Rounded to the nearest dollar, so the blocks don't add to exactly $100.</p></section>
+
+<section id="money"><h2>Spending was $7.7 billion more than income</h2>
+<div class="three"><div><b>$138.6b</b>came in, mostly tax</div><div><b>$146.3b</b>went out</div><div><b>$186.8b</b>owed (net debt), equal to 40.9% of a year's economic output</div></div>
+<h3 style="margin-bottom:12px">Where each $100 of tax comes from</h3><div id="tax"></div>
+<p class="s" style="margin-top:14px">Source: Treasury, Financial Statements of the Government, year to June 2026 (published October 2026). Core Crown figures. Tax was $125.9b of the $138.6b.</p></section>
+
+<section id="life"><h2>How daily life has moved since 2017</h2>
+<p>Each measure is shown at the same three points: around the 2017 change of government, around the 2023 change, and the latest figure. World prices, Covid-19 and decisions made years earlier also move these numbers, so a change during a term isn't proof that the government caused it.</p>
+<div class="key"><span><span class="tag A">Labour-led</span> Oct 2017 to Nov 2023</span><span><span class="tag B">National-led</span> from Nov 2023</span></div>
+<div class="chips" id="chips" role="group" aria-label="Choose a topic"></div><div class="cards" id="cards"></div>
+<p class="s" style="margin-top:18px">Chart scales differ and most don't start at zero, so compare the numbers, not the steepness.</p></section>
+
+<section id="projects"><h2>Who started it, and who finished it</h2>
+<p>Big projects often outlast a government. Each colour shows who was in office at that stage. Tap a project for the story and the cost.</p>
+<div class="key"><span class="tag C">Before Oct 2017</span><span class="tag A">Labour-led, 2017 to 2023</span><span class="tag B">National-led, from Nov 2023</span></div>
+<div class="chips" id="pf" role="group" aria-label="Filter projects"></div><div id="plist"></div>
+<p class="s" style="margin-top:16px">Before October 2017 there was a National-led government from November 2008, and a Labour-led one before that. Labour-led from 2017 to 2020 included NZ First; National-led from 2023 includes ACT and NZ First. Sources: Infrastructure Pipeline, NZTA, Health NZ, Ministry of Transport, Treasury, ministers' published ferry timeline, RNZ, 1News, NZ Herald and Wikipedia, read December 2026.</p></section>
+
+<section id="did"><h2>Main decisions, November 2023 to November 2026</h2>
+<p>A short selection from the National, ACT and NZ First government's term, in plain terms. Parliament passed more than 200 laws in that time, so this isn't everything.</p><div class="did" id="dl"></div>
+<p class="s" style="margin-top:20px">Sources: Inland Revenue, Ministry of Justice, Parliament's list of Acts, NZ Politics promise tracker, 1News, ODT and Wikipedia, read December 2026.</p></section>
+
+<footer><h2>About this page</h2>
+<p>This is an independent summary for the public. It has no link to the government or any party, and it was put together with AI help from published figures. It describes what happened and doesn't rate it.</p>
+<p>Figures were gathered on 23 December 2026. The election was on 7 November 2026 and no new government had been settled by 22 December, so the 2023 to 2026 ministers were staying on as caretakers.</p>
+<p>Most trends were checked against the agency that publishes them. Food, rent, pay after inflation and output per person came through NZ in Numbers, an independent site that republishes official data. Some project history comes from news reports. Latest figures are often revised later. The crime survey began in 2018, so it has no 2017 figure.</p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+/* spending: name, 2025/26, 2016/17, 2022/23 ($m), what it covers */
+const S=[
+['Welfare and super',50449,25511,41575,'NZ Super, Jobseeker and other benefits, and family tax credits. NZ Super alone was about $24.7 billion.'],
+['Health',32917,16223,28489,'Hospitals, GPs, medicines and public health.'],
+['Education',21206,13281,18403,'Early childhood, schools, and tertiary study.'],
+['Interest and finance costs',9057,3534,6569,'The cost of the money the government has borrowed.'],
+['Police, courts and prisons',7077,3882,6165,'Police, courts, and Corrections.'],
+['Transport',6035,2176,5472,'Day-to-day transport and communications costs. New roads and rail are mostly counted separately.'],
+['Running government',5918,3957,6806,'Core government services, such as tax collection, foreign affairs and disaster recovery.'],
+['Defence',3525,2146,2886,'The Navy, Army and Air Force.'],
+['Everything else',10137,5629,11209,'Business and science support, environment, housing, farming and fishing, arts and sport.']];
+const T=[146321,76339,127574], pc=(v,t)=>Math.round(v/t*100);
+let sel=0;
+function tell(){const s=S[sel];$('tell').innerHTML=`<b>${s[0]}: $${(s[1]/1000).toFixed(1)} billion</b>${s[4]}<div class="s" style="margin-top:6px">Out of each $100: $${pc(s[2],T[1])} in 2016/17, $${pc(s[3],T[2])} in 2022/23, $${pc(s[1],T[0])} in 2025/26.</div>`}
+function tree(){const W=$('map').clientWidth,H=$('map').clientHeight;let y=0;
+ $('map').innerHTML=[[0],[1,2],[8,3,4],[5,6,7]].map((r,n)=>{const sum=r.reduce((a,i)=>a+S[i][1],0),h=sum/T[0]*H;let x=0;
+  const o=r.map(i=>{const w=S[i][1]/sum*W,q=`<button id="b${i}" data-i="${i}" class="r${n}" aria-pressed="${i===sel}" style="left:${x}px;top:${y}px;width:${w-3}px;height:${h-3}px"><b>$${pc(S[i][1],T[0])}</b> ${S[i][0]}</button>`;x+=w;return q}).join('');y+=h;return o}).join('')}
+$('map').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=+b.dataset.i;for(const q of $('map').children)q.setAttribute('aria-pressed',q===b);tell()});
+tell();const mro=new ResizeObserver(tree);mro.observe($('map'));
+
+$('tax').innerHTML=[['Tax taken from pay',54.8],['GST',31.2],['Company tax',18.5],['Other personal tax',9.8],['Fuel, alcohol, tobacco and other',11.6]].map(([n,v])=>{const p=Math.round(v/125.9*100);return`<div class="row"><span>${n}</span><i style="width:${p/44*100}%"></i><b>$${p}</b></div>`}).join('');
+
+/* measures: d = [decimal year, label, value]; k = indexes of the three snapshots */
+const Q=(y0,q0,v)=>v.map((x,i)=>{const n=q0+i,y=y0+Math.floor((n-1)/4),q=(n-1)%4;return[y+(q+1)*.25-.05,['Mar','Jun','Sep','Dec'][q]+' '+y,x]});
+const Y=(m,o,ys,v)=>ys.map((y,i)=>[y+o,m+' '+y,v[i]]);
+const yr=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i);
+const p1=v=>v.toFixed(1)+'%',d0=v=>'$'+Math.round(v).toLocaleString('en-NZ');
+const M=[
+['Everyday costs','Prices overall','How much prices rose over the past year (inflation)',p1,Q(2017,3,[1.9,1.6,1.1,1.5,1.9,1.9,1.5,1.7,1.5,1.9,2.5,1.5,1.4,1.4,1.5,3.3,4.9,5.9,6.9,7.3,7.2,7.2,6.7,6.0,5.6,4.7,4.0,3.3,2.2,2.2,2.5,2.7,3.0,3.1,3.1,4.1,3.7]),[0,24,36],'Stats NZ, consumers price index, September 2026 quarter.','pt'],
+['Everyday costs','Food','What $100 of food in September 2017 would cost now',d0,Y('Sep',.7,yr(2017,2026),[100,100.1,102.3,105.5,109.7,118.7,128.2,129.8,135.1,138.3]),[0,6,9],'Stats NZ food price index, September each year; our sum. Food prices rose 3.2% in the year to November 2026.','pc'],
+['Everyday costs','Rent','Middle weekly rent for new tenancies',d0,[...Y('Sep',.7,yr(2017,2025),[410,440,450,470,495,540,580,600,590]),[2026.55,'Jul 2026',590]],[0,6,9],'Tenancy bond data, September each year; the latest month we found is July 2026.','pc'],
+['Everyday costs','House prices','Middle sale price across the country',v=>'$'+v+'k',Y('Nov',.87,yr(2017,2026),[540,575,630,747,925,806,790,795,808,775]),[0,6,9],'Real Estate Institute (REINZ), November each year, as reported at the time or a year later. Later reports revise some years, so REINZ puts the fall in the year to November 2026 at 3.4%.','pc'],
+['Work and income','Unemployment','People without a job who are looking for one',p1,Q(2017,3,[4.7,4.5,4.4,4.6,4.0,4.3,4.2,4.1,4.1,4.1,4.2,4.1,5.2,4.9,4.6,4.0,3.3,3.2,3.3,3.3,3.3,3.4,3.5,3.7,3.9,4.0,4.4,4.7,4.9,5.1,5.2,5.2,5.3,5.4,5.4,5.6,5.7]),[0,24,36],'Stats NZ, household labour force survey, September 2026 quarter.','pt'],
+['Work and income','Hourly pay after inflation','Average pay per hour before tax, in September 2026 dollars',v=>'$'+v.toFixed(2),Y('Sep',.7,yr(2017,2026),[41.72,42.27,43.05,44.21,43.60,43.67,44.11,44.87,45.22,44.86]),[0,6,9],'Stats NZ average hourly earnings, adjusted with the consumers price index by NZ in Numbers.','pc'],
+['Work and income','Economic output per person','The size of the economy divided by population, in 2009/10 dollars so that price rises don\u2019t count',d0,Y('Mar',.2,yr(2017,2026),[49904,50541,51354,51694,50799,52908,54496,54134,52979,53138]),[0,6,9],'Stats NZ, real GDP per person, years to March. The whole economy was 1.7% bigger over the year to September 2026 than over the year before.','pc'],
+['Health','Emergency departments','Patients admitted, sent home or moved within 6 hours',p1,Y('Jun',.45,yr(2017,2026),[90.8,89.5,86.2,89.6,81.9,75.9,71.1,71.2,73.9,76.3]),[0,6,9],'Health NZ, April to June quarter each year. July to September 2026, a winter quarter, was 69.3%, against 68.9% a year earlier.','pt',1],
+['Health','Seeing a specialist','People waiting less than 4 months for a first appointment',p1,Y('Jun',.45,yr(2017,2026),[99.4,97.8,89.8,74.8,86.6,74.5,69.6,61.5,62.0,66.1]),[0,6,9],'Health NZ, April to June quarter each year. July to September 2026 was 66.6%, against 62.3% a year earlier.','pt',1],
+['Health','Planned surgery','People waiting less than 4 months for treatment',p1,Y('Jun',.45,yr(2017,2026),[97.9,95.1,89.6,68.6,78.1,61.0,63.4,63.5,63.9,72.6]),[0,6,9],'Health NZ, April to June quarter each year. July to September 2026 was 71.0%, against 65.9% a year earlier.','pt',1],
+['Health','Childhood immunisation','Children fully immunised by age two',p1,Y('Jun',.45,yr(2017,2026),[93.4,91.9,90.8,91.4,85.4,74.3,77.0,76.5,82.0,83.7]),[0,6,9],'Health NZ, April to June quarter each year. A new register has been used since 2022, so part of that year\u2019s change is how it was counted. July to September 2026 was 83.5%.','pt',1],
+['Children and safety','Children in hardship','Children in homes that go without several basics',p1,Y('Jun',.45,yr(2017,2025),[12.7,13.3,13.3,11.6,11.0,10.6,12.6,13.5,14.4]),[0,6,8],'Stats NZ, material hardship, years to June. The survey and index changed for 2025. Stats NZ corrected the 2025 figure in September 2026, with full details due in February 2027. It had said the rise from 2024 was too small to be sure of.','pt'],
+['Children and safety','School attendance','Students at school more than 90% of term 2',p1,Y('Term 2',.45,yr(2017,2026),[63.0,63.8,57.7,64.2,59.7,39.9,47.0,53.4,58.4,64.3]),[0,6,9],'Ministry of Education and DPMC. Covid-19 affected how 2020 and 2021 were recorded.','pt',1],
+['Children and safety','Experience of crime','Adults affected by at least one crime in the past year',p1,[[2018.7,'2018',29.6],[2021.7,'2021',29.0],[2022.7,'2022',30.7],[2023.7,'2023',31.6],[2024.7,'2024',29.5],[2025.7,'2025',27.5]],[0,3,5],'Ministry of Justice, NZ Crime and Victims Survey. It counts crime whether or not it was reported to Police. It has a margin of error. 2019 and 2020 aren\u2019t shown.','pt'],
+['Government books','Tax collected','Tax as a share of the whole economy',p1,Y('Jun',.45,yr(2017,2026),[27.4,27.1,27.9,26.8,28.5,29.7,28.0,28.7,27.9,27.6]),[0,6,9],'Treasury, core Crown tax revenue as a share of GDP, years to June.','pt'],
+['Government books','Government spending','Spending as a share of the whole economy',p1,Y('Jun',.45,yr(2017,2026),[27.7,27.3,28.0,34.3,31.4,34.4,31.8,33.1,32.5,32.0]),[0,6,9],'Treasury, core Crown expenses as a share of GDP, years to June.','pt'],
+['Government books','Government debt','Net debt as a share of the whole economy',p1,Y('Jun',.45,yr(2017,2026),[21.6,19.5,18.6,26.2,29.7,35.2,38.7,41.8,41.8,40.9]),[0,6,9],'Treasury, net core Crown debt as a share of GDP, years to June.','pt']];
+const mv=(a,b,u)=>{const x=u==='pt'?b-a:(b/a-1)*100,r=Math.abs(x)<.05?0:Math.abs(x);return r?`${x>0?'up':'down'} ${r.toFixed(1)}${u==='pt'?' points':'%'}`:'no change'};
+const groups=[...new Set(M.map(m=>m[0]))];let g=groups[0];
+$('chips').innerHTML=groups.map(x=>`<button type="button" aria-pressed="${x===g}">${x}</button>`).join('');
+const cro=new ResizeObserver(es=>es.forEach(e=>draw(e.target)));
+function cards(){cro.disconnect();$('cards').innerHTML=M.map((m,i)=>m[0]!==g?'':`<article class="card"><h3>${m[1]}</h3><p>${m[2]}</p>
+<div class="snap">${m[5].map(k=>`<div><b>${m[3](m[4][k][2])}</b><span>${m[4][k][1]}</span></div>`).join('')}</div>
+<p class="move">${m[4][m[5][0]][1].slice(-4)} to ${m[4][m[5][1]][1].slice(-4)}: <b>${mv(m[4][m[5][0]][2],m[4][m[5][1]][2],m[7])}</b>. ${m[4][m[5][1]][1].slice(-4)} to ${m[4][m[5][2]][1].slice(-4)}: <b>${mv(m[4][m[5][1]][2],m[4][m[5][2]][2],m[7])}</b>.</p>
+<svg data-i="${i}" role="img" aria-label="${m[1]}, line chart. All values are listed below"></svg>
+<details><summary>All the numbers and source</summary><div class="nums">${m[4].map(d=>`<span>${d[1]}<b>${m[3](d[2])}</b></span>`).join('')}</div><p class="s">${m[6]}</p></details></article>`).join('');
+document.querySelectorAll('#cards svg').forEach(s=>cro.observe(s))}
+function draw(s,hi){const m=M[s.dataset.i],w=s.clientWidth;if(!w)return;const h=172,L=50,R=12,t=24,b=24,v=m[4].map(d=>d[2]);
+ let lo=m[8]?0:Math.min(...v),up=m[8]?100:Math.max(...v),st=(up-lo)/3||1,mag=10**Math.floor(Math.log10(st));st=[1,2,2.5,5,10].map(x=>x*mag).find(x=>x>=st*.8);if(m[8])st=50;lo=Math.floor(lo/st)*st;up=Math.ceil(up/st)*st;
+ const X=y=>L+(y-2017)/(2027-2017)*(w-L-R),Z=q=>t+(up-q)/(up-lo)*(h-t-b);let o='';
+ const f=q=>{const a=m[3](q);return a.replace(/\.0+%$/,'%').replace(/\.00$/,'').replace(/,000$/,'k').replace('$1000k','$1m')};
+ const x1=X(2017.82),x2=X(2023.91);
+ o+=`<rect x="${x1}" y="${t}" width="${x2-x1-1}" height="${h-t-b}" style="fill:var(--at)"/><rect x="${x2+1}" y="${t}" width="${w-R-x2-1}" height="${h-t-b}" style="fill:var(--bt)"/><text x="${x1+3}" y="16" style="fill:var(--a);font-weight:600">Labour-led</text><text x="${Math.min(x2+3,w-76)}" y="16" style="fill:var(--b);font-weight:600">National-led</text>`;
+ for(let q=lo;q<=up+st/1e3;q+=st)o+=`<line x1="${L}" x2="${w-R}" y1="${Z(q)}" y2="${Z(q)}" style="stroke:var(--line)"/><text x="${L-6}" y="${Z(q)+4}" text-anchor="end">${f(+q.toFixed(4))}</text>`;
+ for(const y of[2017,2020,2023,2026])o+=`<text x="${X(y)+(y===2017?0:0)}" y="${h-6}" text-anchor="${y===2017?'start':'middle'}">${y}</text>`;
+ let p='',pv;for(const d of m[4]){p+=(pv&&d[0]-pv<1.6?'L':'M')+X(d[0])+' '+Z(d[2]);pv=d[0]}
+ if(m[1]==='Experience of crime')o+=`<line x1="${X(m[4][0][0])}" y1="${Z(m[4][0][2])}" x2="${X(m[4][1][0])}" y2="${Z(m[4][1][2])}" stroke-dasharray="4 4" style="stroke:var(--mute)"/>`;
+ o+=`<path d="${p}" fill="none" stroke-width="2.5" stroke-linejoin="round" style="stroke:var(--ink)"/>`;
+ for(const k of m[5]){const d=m[4][k];o+=`<circle cx="${X(d[0])}" cy="${Z(d[2])}" r="5" stroke-width="2" style="fill:var(--ink);stroke:var(--bg)"/>`}
+ if(hi!=null){const d=m[4][hi],tx=d[1]+': '+m[3](d[2]),tw=tx.length*7.4+14,cx=X(d[0]),bx=Math.max(L,Math.min(w-R-tw,cx-tw/2)),by=Z(d[2])>t+40?t+4:h-b-28;
+  o+=`<line x1="${cx}" x2="${cx}" y1="${t}" y2="${h-b}" style="stroke:var(--mute)"/><circle cx="${cx}" cy="${Z(d[2])}" r="6" stroke-width="2" style="fill:var(--ink);stroke:var(--bg)"/><rect x="${bx}" y="${by}" width="${tw}" height="24" rx="4" style="fill:var(--ink)"/><text x="${bx+tw/2}" y="${by+16}" text-anchor="middle" style="fill:var(--bg);font-weight:600">${tx}</text>`}
+ s.innerHTML=o;s._x=X}
+const over=e=>{const s=e.target.closest&&e.target.closest('#cards svg');if(!s||!s._x)return;const x=e.clientX-s.getBoundingClientRect().left,d=M[s.dataset.i][4];let k=0;d.forEach((q,i)=>{if(Math.abs(s._x(q[0])-x)<Math.abs(s._x(d[k][0])-x))k=i});draw(s,k)};
+$('cards').addEventListener('pointermove',over);$('cards').addEventListener('pointerdown',over);
+$('cards').addEventListener('pointerout',e=>{const s=e.target.closest('svg');if(s&&!s.contains(e.relatedTarget)&&e.pointerType==='mouse')draw(s)});
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;g=b.textContent;for(const q of $('chips').children)q.setAttribute('aria-pressed',q===b);cards()};
+cards();
+
+/* projects: name, group, status, four stages [label, when, era], story lines */
+const P=[
+['City Rail Link, Auckland','Finished','Open since September 2026. Cost $5.5 billion.',[['Started','2013','C'],['Funded','2016','C'],['Changed','2019, 2023','A'],['Finished','2026','B']],
+ ['<b>2013 to 2017, National-led:</b> agreed to back a tunnel Auckland councils had long planned, then confirmed it would pay half.','<b>2019 and 2023, Labour-led:</b> main tunnel contracts were signed. The cost rose to $4.4 billion, then $5.5 billion.','<b>September 2026, National-led:</b> trains began running.']],
+['Manawat\u016b Tararua Highway','Finished','Open since June 2025. Cost $824 million.',[['Started','2018','A'],['Funded','2019','A'],['Built','2021 to 2025','A','B'],['Finished','2025','B']],
+ ['<b>April 2017, National-led:</b> slips closed the old Manawat\u016b Gorge road for good.','<b>2018 to 2021, Labour-led:</b> the new route was chosen, $620 million was approved and building began.','<b>June 2025, National-led:</b> it opened. About $165 million had been added in May 2024, taking the cost to $824 million.']],
+['Transmission Gully, Wellington','Finished','Open since March 2022.',[['Started','2008','C'],['Funded','2014','C'],['Changed','2020','A'],['Finished','2022','A']],
+ ['<b>June 2008, Labour-led:</b> a preferred route was announced. <b>December 2009, National-led:</b> the next government gave the project the go-ahead.','<b>July 2014, National-led:</b> the contract to build and run it was signed.','<b>2020, Labour-led:</b> costs rose after a dispute with the builder, and Covid-19 stopped work for a time.','<b>March 2022, Labour-led:</b> it opened.']],
+['New Dunedin Hospital','Under way','Outpatient building in use since October 2026. Main building due 2031.',[['Started','2017','C'],['Funded','2018 to 2023','A'],['Changed','2022, 2025','A','B'],['Finished','Part, 2026','B']],
+ ['<b>August 2017, National-led:</b> the first business case was approved, at $1.2 to $1.4 billion.','<b>2018 to 2023, Labour-led:</b> the site was bought, money was added and the outpatient building began. In December 2022 planned beds were cut to 398. The approved plan had said 421, though Health NZ later put it at 410. In April 2023, $10 million of other cuts was reversed.','<b>January 2025, National-led:</b> the main building was set at 351 beds and the total at $1.88 billion. Its building contract followed in September 2025. The outpatient building opened in August 2026 and saw its first patients in October.']],
+['Cook Strait ferries','Under way','Two new ferries due in 2029. Government share capped at $1.7 billion.',[['Started','2018','A'],['Funded','2020','A'],['Changed','2023','B'],['Finish due','2029','N']],
+ ['<b>2018 to 2021, Labour-led:</b> KiwiRail proposed two large rail ferries. The government put in $400 million in 2020, and ships were ordered in 2021, when the whole project was put at $1.45 billion.','<b>2023:</b> the expected total rose to $2.6 billion in February and about $3 billion in November, when the government changed.','<b>December 2023, National-led:</b> it declined to pay the extra and the project was cancelled. KiwiRail put the final cost of that at $671 million.','<b>2025, National-led:</b> two smaller rail ferries were ordered. Ships and port works are put at about $1.87 billion.']],
+['\u014ctaki to north of Levin highway','Under way','Building began in 2025. Due 2029, at $2.1 billion.',[['Started','2009','C'],['Funded','2020','A'],['Changed','2025','B'],['Finish due','2029','N']],
+ ['<b>2009, National-led:</b> listed as a priority road.','<b>2018 to 2021, Labour-led:</b> the route was chosen and $817 million set aside in 2020, raised to $1.5 billion in 2021.','<b>2025, National-led:</b> the cost was put at $2.1 billion, contracts were signed and building began.']],
+['O Mahurangi Penlink, north Auckland','Under way','Due late 2029.',[['Started','2002','C'],['Funded','2020','A'],['Changed','2024 to 2026','B'],['Finish due','2029','N']],
+ ['<b>2002, Rodney District Council:</b> began the project, which later passed to Auckland Council.','<b>2020 to 2023, Labour-led:</b> took it over with $411 million, raised to $830 million in 2021. Building began in 2023.','<b>2024 to 2026, National-led:</b> slips and a difficult bridge moved opening from 2026 to 2028, then to late 2029. A further cost rise is being worked out.']],
+['Mt Messenger bypass, Taranaki','Under way','Being built. No confirmed opening date.',[['Started','2017','C'],['Building','2022','A'],['Changed','2025','B'],['Finish','Not set','N']],
+ ['<b>2017, National-led:</b> builders were appointed and the route chosen.','<b>2022, Labour-led:</b> main work began after court challenges, with a budget of $280 million set in 2021.','<b>2025, National-led:</b> the budget rose to $365 million, then up to $590 million for two of the three sections. The last piece of land was still in dispute.']],
+['Warkworth to Te Hana highway','Under way','Contract signed July 2026. Due 2033.',[['Started','2016','C'],['Approved','2021','A'],['Funded','2025, 2026','B'],['Finish due','2033','N']],
+ ['<b>2016, National-led:</b> the plan for the whole Northland route was developed.','<b>2019 to 2021, Labour-led:</b> a detailed case was completed and planning consent granted.','<b>2024 to 2026, National-led:</b> it was made a priority, the government agreed a $1.6 billion loan, and a private group signed on to build and run it. The $3.6 billion contract value covers building, borrowing, running and upkeep for 25 years, in today\u2019s money. Main building is due to start in November 2027.']],
+['Auckland light rail','Stopped','Cancelled January 2024. More than $228 million spent.',[['Started','2018','A'],['Funded','Planning only','A'],['Changed','2020, 2022','A'],['Stopped','2024','B']],
+ ['<b>2015:</b> Auckland Transport, a council body, first proposed it.','<b>2018 to 2022, Labour-led:</b> took it up, then moved to a fully separate track in 2020 and a partly tunnelled line in 2022, put at $14.6 billion.','<b>January 2024, National-led:</b> cancelled it before any track was laid.']],
+['Planning and building rules','Laws','New laws passed September 2026. Expected to take effect in 2029.',[['First replacement','2023','A'],['Repealed','2023','B'],['Second replacement','2026','B'],['Takes effect','2029','N']],
+ ['The Resource Management Act 1991 decides what can be built and how nature is protected. Both governments set out to replace it.','<b>August 2023, Labour-led:</b> passed two new laws.','<b>December 2023, National-led:</b> repealed them, then passed its own two in September 2026.']],
+['Water pipes and drains','Laws','Council plans agreed, worth $47.9 billion over ten years.',[['First plan','2022','A'],['Repealed','2024','B'],['Second plan','2025','B'],['Councils switch','2026, 2027','N']],
+ ['<b>2022 and 2023, Labour-led:</b> passed laws to move council water services into large regional bodies, often called Three Waters.','<b>February 2024, National-led:</b> repealed them. Its own system, Local Water Done Well, passed in 2024 and 2025. Councils keep ownership and choose how to run it: in the first plans, 44 chose separate companies and 23 kept it in-house.']]];
+let f='All';const F=['All','Finished','Under way','Stopped','Laws'];
+$('pf').innerHTML=F.map(x=>`<button type="button" aria-pressed="${x===f}">${x}</button>`).join('');
+const era={A:'Labour-led',B:'National-led',C:'Before Oct 2017',N:'Not yet'};
+function projects(){$('plist').innerHTML=P.filter(p=>f==='All'||p[1]===f).map(p=>`<details class="proj"><summary><div><h3>${p[0]}</h3><p class="now">${p[2]}</p><div class="st">${p[3].map(s=>`<div class="${s[2]}"${s[3]?` style="background:linear-gradient(90deg,var(--at) 50%,var(--bt) 50%)"`:''}><b>${s[0]}</b><strong${s[3]?' style="color:var(--ink)"':''}>${s[1]}</strong>${s[3]?`<span style="color:var(--ink)">Both</span>`:era[s[2]]}</div>`).join('')}</div></div></summary><ul class="steps">${p[4].map(x=>`<li>${x}</li>`).join('')}</ul></details>`).join('')}
+$('pf').onclick=e=>{const b=e.target.closest('button');if(!b)return;f=b.textContent;for(const q of $('pf').children)q.setAttribute('aria-pressed',q===b);projects()};
+projects();
+
+$('dl').innerHTML=[
+['Tax and savings',[['Income tax brackets were raised, so people pay the lower rates on more of their income.','31 July 2024'],['KiwiSaver: the standard contribution rose from 3% to 3.5%, and the government\u2019s own contribution was halved.','July 2025 and April 2026'],['Landlords can again deduct all their mortgage interest from taxable rent.','In full from April 2025']]],
+['Health',[['Five national targets were set for waiting times, cancer treatment and immunisation.','March 2024'],['Te Aka Whai Ora, the M\u0101ori Health Authority, was closed.','30 June 2024'],['The 2022 smokefree law changes were repealed.','March 2024']]],
+['Schools',[['Cellphones were banned at school, and an hour a day each of reading, writing and maths was required.','2024'],['Charter schools were brought back.','September 2024'],['NCEA is to be replaced. The first new certificate is planned for 2029.','Confirmed May 2026']]],
+['Work',[['Fair Pay Agreements were repealed, and 90-day trials were extended to all employers.','December 2023'],['Pay equity rules were changed. 33 claims under way were stopped and would need to start again.','May 2025']]],
+['Law and order',[['Gang patches were banned in public, and police got new powers to break up gang gatherings.','21 November 2024']]],
+['Land, energy and trade',[['A fast-track approval process for large projects became law.','December 2024'],['The 2018 ban on new offshore oil and gas exploration was repealed.','August 2025'],['A free trade agreement with India took effect.','October 2026']]],
+['Treaty and local democracy',[['Local polls on M\u0101ori wards were brought back.','July 2024'],['The Treaty Principles Bill was voted down in Parliament, 112 votes to 11.','April 2025']]]
+].map(([h,l])=>`<div><h3>${h}</h3><ul>${l.map(x=>`<li>${x[0]}<span>${x[1]}</span></li>`).join('')}</ul></div>`).join('');
+}
+</script></body></html>
